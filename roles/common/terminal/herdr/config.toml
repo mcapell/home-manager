@@ -13,5 +13,5 @@ status_indicators = "symbols"
 delivery = "terminal"
 
 [theme]
-name = "kanagawa"
+name = "terminal"
 auto_switch = false

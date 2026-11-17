@@ -38,6 +38,7 @@ in
   };
 
   home.file.".config/ghostty/config".text = ''
+    theme = Gruvbox Dark
     font-family = "JetBrainsMono Nerd Font"
     font-size = 14
     command = "${fish}/bin/fish"
