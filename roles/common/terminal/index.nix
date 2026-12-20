@@ -27,6 +27,10 @@ in
   home.file.".tmux.conf".source = ./tmux/tmux.conf;
   home.file.".config/herdr/config.toml".source = ./herdr/config.toml;
 
+  xdg.configFile."herdr-core/config.toml".text = ''
+    shell = ["${fish}/bin/fish"]
+  '';
+
   home.file.".config/fish/functions" = {
     source = ./fish/functions;
     recursive = true;
