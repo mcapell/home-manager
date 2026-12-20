@@ -7,6 +7,7 @@ in
   home.packages = with pkgs; [
     fish
     pkgs.unstable.tmux
+    pkgs.unstable.herdr-core # provides hc
     zellij
     pkgs.unstable.nerd-fonts.jetbrains-mono
   ];

@@ -30,7 +30,6 @@ in
 
         nicotine-plus # music download
         herdrDesktop
-        unstable.herdr-core # provides hc
     ];
 
     # Expose the launcher and icon in the user's XDG data directory so GNOME
